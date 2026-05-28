@@ -27,7 +27,7 @@ Richard Feynman playing the bongos, the most clever person that this world has e
 
 
 ## 🔬 Research & Projects
-- [Defining it....](asd) 2026 - I
+- [Equivariant Message Passing for Ionic Batteries](https://github.com/jorgemunozl/mlpdft.git) 2026 - I
 - [Understanding Vision Language Action Models](asd) 2026 - 0
 - [Solving the Many Electrons Schrodinger Equation with Transformers](https://jorgemunozl.github.io/portfolio/project_transformers) 2025 - II
 - [Fine tunning Llama Vision for the recognisement of flowcharts](https://jorgemunozl.github.io/portfolio/project-flowcharts) 2025 - I
