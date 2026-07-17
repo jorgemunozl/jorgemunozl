@@ -27,11 +27,13 @@ Richard Feynman playing the bongos, the most clever person that this world has e
 
 
 ## 🔬 Research & Projects
+
 - [Study of point defects over the diamond to see if its good material for quantum techonologies](https://github.com/jorgemunozl/diamonty.git) 2026 - II Winter
 - [Equivariant Message Passing Neural Networks for Ionic Batteries](https://github.com/jorgemunozl/mlpdft.git) 2026 - I Autumn
 - [Understanding Vision Language Action Models](https://github.com/jorgemunozl/vla-test.git) 2026 - 0 Summer
-- [Solving the Many Electrons Schrodinger Equation with Transformers](https://jorgemunozl.github.io/portfolio/project_transformers) 2025 - II Spring
-- [Fine tunning Llama Vision for the recognisement of flowcharts](https://jorgemunozl.github.io/portfolio/project-flowcharts) 2025 - I Autumn
+- [Solving the Many Electrons Schrodinger Equation with Transformers](https://jorgemunozl.github.io/portfolio/project_transformers) 2025 - III Spring
+- [Fine tunning Llama Vision for the recognisement of flowcharts](https://jorgemunozl.github.io/portfolio/project-flowcharts) 2025 - II Winter
+- [Synthetic Flowchart generator trough a orchestration using Langgraph](https://github.com/jorgemunozl/Synthetic-Data.git) 2025 - I Autumn
  
 ## 📫 How to Reach Me
 
